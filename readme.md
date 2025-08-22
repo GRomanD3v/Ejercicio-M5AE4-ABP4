@@ -28,6 +28,8 @@ Las promesas mejoran la estructura del código asíncrono, permitiendo un manejo
 
 - Consumo: La función obtenerUsuarioPromise se llama, y luego se encadena el método .then() para manejar el resultado. En este caso, se muestra el nombre y la ciudad del usuario en la interfaz.
 
+---
+
 ### 3. Uso de Async/Await
 Async/Await es la forma más moderna y legible de manejar promesas en JavaScript. Permite escribir código asíncrono que parece síncrono, lo que facilita su lectura y depuración.
 
